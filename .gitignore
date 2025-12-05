@@ -1,0 +1,5 @@
+check_for_blobless.txt
+venv/
+venv/*
+venv
+.DS_Store

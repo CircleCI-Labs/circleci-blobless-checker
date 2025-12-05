@@ -1,0 +1,6 @@
+# Requirements for search_circleci_configs.py
+# Install with: pip install -r requirements_circleci_scanner.txt
+
+# YAML parsing for CircleCI config modification
+PyYAML>=6.0.1
+
