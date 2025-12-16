@@ -64,9 +64,7 @@ deactivate
 
 ## Minimum Requirements
 
-* Python 3.8+
-* A CircleCI personal API token ([get yours here](https://app.circleci.com/settings/user/tokens))
-* An organisation ID (find this in "Organization Settings")
+* Python 3.10+
 
 ## Documentation
 
