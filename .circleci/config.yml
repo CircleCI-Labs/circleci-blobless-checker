@@ -12,8 +12,8 @@ jobs:
           fingerprints:
             - "SHA256:/8xzUWqRilYCEDM7HrOrxJvLoWVGGVI45m2+e5x4Dhg"
       - site-to-site-connectivity/setup
-      - site-to-site-connectivity/checkout:
-          git-url: git@github.com:CircleCI-Labs/circleci-blobless-checker.git
+      # - site-to-site-connectivity/checkout:
+      #     git-url: git@github.com:CircleCI-Labs/circleci-blobless-checker.git
       - run:
           name: Test app
           command: |
