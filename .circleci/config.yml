@@ -3,7 +3,7 @@ version: 2.1
 parameters:
   git-url:
     type: string
-    default: "git@github.com:CircleCI-Labs/circleci-blobless-checker.git"
+    default: ""
 
 orbs:
   site-to-site-connectivity: cci-labs/site-to-site-connectivity@0.0.1
@@ -15,7 +15,7 @@ jobs:
     steps:
       - site-to-site-connectivity/setup
       - site-to-site-connectivity/checkout:
-          git-url: << pipeline.parameters.git-url >>
+            git-url: << pipeline.parameters.git-url >>
       - run:
           name: Test app
           command: |
