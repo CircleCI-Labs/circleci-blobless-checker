@@ -1,9 +1,9 @@
 version: 2.1
 
-parameters:
-  git-url:
-    type: string
-    default: ""
+# parameters:
+#   git-url:
+#     type: string
+#     default: ""
 
 orbs:
   site-to-site-connectivity: cci-labs/site-to-site-connectivity@0.0.1
