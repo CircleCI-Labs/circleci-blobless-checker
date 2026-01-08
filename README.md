@@ -24,6 +24,8 @@
 > ✅ **Used by real CircleCI customers**  
 > ❌ **NOT officially supported by CircleCI support**
 
+### Note: At this time, Bitbucket and Gitlab VCS are not supported.
+
 ## Introduction
 
 CircleCI's adoption of blobless checkout deliver fast code checkout during your job steps. This toolkit helps you quickly analyze your codebase where blobless checkouts may cause indeterminate job failures, and take actionable steps to update the checkout method to the classic "full" checkout with a ready to use script.
@@ -53,7 +55,7 @@ pip install -r requirements_circleci_scanner.txt
 # Run the script
 ./search_circleci_configs.py
 
-# Stop the virtual environment
+# Stop the virtual environment when finished with the script
 deactivate
 ```
 
@@ -64,7 +66,7 @@ deactivate
 
 ## Minimum Requirements
 
-* Python 3.8+
+* Python 3.12+ (Older versions may work, but are not officially supported)
 * A CircleCI personal API token ([get yours here](https://app.circleci.com/settings/user/tokens))
 * An organisation ID (find this in "Organization Settings")
 
